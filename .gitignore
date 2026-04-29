@@ -1,0 +1,52 @@
+# Souta.co Thrift Shop - Git Ignore File
+# Prevents sensitive files from being committed to version control
+
+# Environment variables with sensitive credentials
+.env
+
+# Composer dependencies (can be regenerated)
+/vendor/
+
+# Configuration files with credentials
+config_local.php
+
+# Log files
+*.log
+error_log
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# User uploaded files (if you add file upload feature)
+/uploads/*
+!/uploads/.gitkeep
+
+# Database backups
+*.sql.gz
+*.sql.zip
+backup/
+
+# PHPMailer (if installed via Composer, otherwise keep it)
+# /PHPMailer/
+
+# Test files
+test_*.php
+debug.php
